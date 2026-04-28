@@ -1,0 +1,22 @@
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Hugging Face / local cache
+.cache/
+huggingface/
+*.cache
+
+# Model outputs / trained weights
+models/
+
+# OS / editor noise
+.vscode/
+.DS_Store
+Thumbs.db
